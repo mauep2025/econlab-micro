@@ -1,0 +1,134 @@
+/* ==========================================================================
+   EconLab Micro — Design Tokens
+   Editorial Academic Aesthetic (Light & Dark themes)
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Light Theme — Ivory Editorial Paper & Forest/Navy Academic Accents */
+  --bg: #f7f8f6;
+  --bg-subtle: #eff2ee;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --surface-muted: #f2f5f2;
+
+  --text: #162026;
+  --text-secondary: #415058;
+  --text-muted: #66757e;
+
+  --border: #dce3df;
+  --border-strong: #c4d0ca;
+
+  /* Academic Brand Accents */
+  --primary: #0f5c4d;
+  --primary-hover: #0b493d;
+  --primary-soft: #e6f2ef;
+  --primary-ink: #ffffff;
+
+  --secondary: #1e3a5f;
+  --secondary-soft: #e9eff7;
+
+  --accent-amber: #b46917;
+  --accent-amber-soft: #fdf3e6;
+
+  --success: #166534;
+  --success-soft: #e8f7ee;
+  --danger: #b42318;
+  --danger-soft: #fdeceb;
+  --info: #1d4ed8;
+  --info-soft: #eaf1ff;
+
+  /* Chart Palette */
+  --chart-bg: #ffffff;
+  --chart-grid: #e8eeeb;
+  --chart-axis: #526169;
+  --chart-budget: #1e3a5f;
+  --chart-budget-new: #0f5c4d;
+  --chart-budget-comp: #b46917;
+  --chart-ic: #0f5c4d;
+  --chart-ic-alt: #5b7f77;
+  --chart-ic-new: #2563eb;
+  --chart-point-a: #1e3a5f;
+  --chart-point-b: #b46917;
+  --chart-point-c: #0f5c4d;
+  --chart-violation: #c92a2a;
+  --chart-area-cv: rgba(15, 92, 77, 0.16);
+  --chart-area-cs: rgba(30, 58, 95, 0.14);
+  --chart-area-ev: rgba(180, 105, 23, 0.16);
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(22, 32, 38, 0.05);
+  --shadow-sm: 0 2px 8px rgba(22, 32, 38, 0.06);
+  --shadow-md: 0 8px 24px rgba(22, 32, 38, 0.08);
+  --shadow-lg: 0 16px 40px rgba(22, 32, 38, 0.12);
+
+  /* Layout */
+  --header-h: 68px;
+  --max-width: 1220px;
+  --transition: 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+[data-theme="dark"] {
+  --bg: #0f1619;
+  --bg-subtle: #141e22;
+  --surface: #172328;
+  --surface-elevated: #1c2a30;
+  --surface-muted: #1f2f36;
+
+  --text: #eef3f5;
+  --text-secondary: #b9c8cf;
+  --text-muted: #889aa3;
+
+  --border: #283941;
+  --border-strong: #394e58;
+
+  --primary: #34a88f;
+  --primary-hover: #45bc9f;
+  --primary-soft: rgba(52, 168, 143, 0.16);
+  --primary-ink: #081814;
+
+  --secondary: #74a4dd;
+  --secondary-soft: rgba(116, 164, 221, 0.15);
+
+  --accent-amber: #ebb05b;
+  --accent-amber-soft: rgba(235, 176, 91, 0.16);
+
+  --success: #4ade80;
+  --success-soft: rgba(74, 222, 128, 0.14);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.15);
+  --info: #60a5fa;
+  --info-soft: rgba(96, 165, 250, 0.16);
+
+  --chart-bg: #131d21;
+  --chart-grid: #223138;
+  --chart-axis: #98abb4;
+  --chart-budget: #74a4dd;
+  --chart-budget-new: #34a88f;
+  --chart-budget-comp: #ebb05b;
+  --chart-ic: #34a88f;
+  --chart-ic-alt: #5f8c83;
+  --chart-ic-new: #60a5fa;
+  --chart-point-a: #74a4dd;
+  --chart-point-b: #ebb05b;
+  --chart-point-c: #34a88f;
+  --chart-violation: #f87171;
+  --chart-area-cv: rgba(52, 168, 143, 0.22);
+  --chart-area-cs: rgba(116, 164, 221, 0.20);
+  --chart-area-ev: rgba(235, 176, 91, 0.22);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.30);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.50);
+}
